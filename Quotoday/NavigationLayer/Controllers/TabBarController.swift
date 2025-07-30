@@ -11,9 +11,8 @@ class TabBarController: UITabBarController {
     
     init(tabBarControllers: [UIViewController]) {
         super.init(nibName: nil, bundle: nil)
-        for i in 0..<tabBarControllers.count {
-            tabBarControllers[i].tabBarItem = .init(title: "\(i)", image: UIImage(systemName: "house.fill"), tag: i)
-            self.addChild(tabBarControllers[i])
+        for tabBar in tabBarControllers {
+            self.addChild(tabBar)
         }
     }
     required init?(coder: NSCoder) {
