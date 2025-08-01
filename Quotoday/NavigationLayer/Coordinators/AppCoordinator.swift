@@ -20,19 +20,19 @@ private extension AppCoordinator {
         
         let homeNavigationController = UINavigationController()
         let homeCoordinator = HomeCoordinator(type: .home, navigationController: homeNavigationController)
-        homeNavigationController.tabBarItem = UITabBarItem(title: "Home", image: UIImage(systemName: "house"), tag: 1)
+        homeNavigationController.tabBarItem = UITabBarItem(title: "", image: UIImage(resource: .homeIco).withTintColor(AppColors.gray), tag: 1)
         homeCoordinator.finichDelegate = self
         homeCoordinator.start()
         
         let favoritesNavigationController = UINavigationController()
         let favoritesCoordinator = FavoritesCoordinator(type: .favorite, navigationController: favoritesNavigationController)
-        favoritesNavigationController.tabBarItem = UITabBarItem(title: "Favorites", image: UIImage(systemName: "house"), tag: 0)
+        favoritesNavigationController.tabBarItem = UITabBarItem(title: "", image: UIImage(resource: .favoriteIco).withTintColor(AppColors.gray), tag: 0)
         favoritesCoordinator.finichDelegate = self
         favoritesCoordinator.start()
         
         let creationQuoteNavigationController = UINavigationController()
         let creationQuoteCoordinator = CreationQuoteCoordinator(type: .createQuote, navigationController: creationQuoteNavigationController)
-        creationQuoteNavigationController.tabBarItem = UITabBarItem(title: "CreationQuote", image: UIImage(systemName: "house"), tag: 2)
+        creationQuoteNavigationController.tabBarItem = UITabBarItem(title: "", image: UIImage(resource: .editIco).withTintColor(AppColors.gray), tag: 2)
         creationQuoteCoordinator.finichDelegate = self
         creationQuoteCoordinator.start()
         
@@ -42,6 +42,7 @@ private extension AppCoordinator {
         
         let tabBarControllers = [favoritesNavigationController, homeNavigationController, creationQuoteNavigationController]
         let tabBarController = TabBarController(tabBarControllers: tabBarControllers)
+        tabBarController.selectedIndex = 1
         
         navigationController.pushViewController(tabBarController, animated: true)
         

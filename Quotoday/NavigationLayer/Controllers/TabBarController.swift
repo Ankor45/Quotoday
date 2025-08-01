@@ -23,9 +23,12 @@ class TabBarController: UITabBarController {
         super.viewDidLoad()
         
         tabBar.backgroundColor = .white
-        tabBar.tintColor = .blue
+        tabBar.tintColor = AppColors.black
         tabBar.itemPositioning = .centered
         tabBar.itemWidth = 40.0
         tabBar.itemSpacing = 30.0
+       
+        let image = UIImage(systemName: "circle.fill")?.resizableImage(withCapInsets: UIEdgeInsets(top: 0, left: 0, bottom: -2, right: -2.8), resizingMode: .stretch)
+        tabBar.selectionIndicatorImage = image?.withTintColor(AppColors.lightGreen)
     }
 }
