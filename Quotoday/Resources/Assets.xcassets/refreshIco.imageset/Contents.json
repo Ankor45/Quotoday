@@ -1,0 +1,12 @@
+{
+  "images" : [
+    {
+      "filename" : "refreshIco.pdf",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}
