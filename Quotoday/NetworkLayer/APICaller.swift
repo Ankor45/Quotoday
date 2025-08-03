@@ -9,7 +9,7 @@ import Foundation
 
 final class APIQuoteCaller {
     static let shared = APIQuoteCaller()
-    
+    private var quotes = [Quote]()
     public func getQuoteList(completion: @escaping ([Quote]) -> Void) {
         let url = URL(string: "https://api.api-ninjas.com/v1/quotes")!
         var request = URLRequest(url: url)
@@ -20,7 +20,6 @@ final class APIQuoteCaller {
             do {
                 let jsonData = try JSONDecoder().decode([Quote].self, from: data)
                 completion(jsonData)
-                jsonData.forEach{print($0.quote)}
             }
             catch {
                 print("Error: \(error)")

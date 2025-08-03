@@ -1,0 +1,12 @@
+{
+  "images" : [
+    {
+      "filename" : "favoriteFillIco.pdf",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}

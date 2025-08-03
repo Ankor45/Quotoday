@@ -27,6 +27,10 @@ class HomeQuoteCell: UITableViewCell {
     required init?(coder: NSCoder) {
         fatalError("init(coder:) has not been implemented")
     }
+    override func prepareForReuse() {
+        super.prepareForReuse()
+        quoteLabel.text = nil
+    }
     
     //MARK: - Methods
     public func configure(with quote: Quote) {
